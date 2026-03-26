@@ -1,2 +1,4 @@
 .env
 langchain_env/
+*__pycache__/
+config.py
